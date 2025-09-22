@@ -6,7 +6,7 @@ function timing(){
     const hours = Math.floor((date/(1000*60*60))%24);
     const minutes = Math.floor((date/(1000*60))%60);
     const seconds = Math.floor((date/(1000))%60);
-    const dayss = document.getElementById('Daysss');
+    const dayss = document.getElementById('Daysss1');
     dayss.innerHTML= days;
     const dayss1 = document.getElementById('Daysss2');
     dayss1.innerHTML= hours;
